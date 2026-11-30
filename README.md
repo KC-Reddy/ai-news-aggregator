@@ -1,12 +1,12 @@
 # AI News Aggregator
 
-An AI-powered news aggregator that collects articles from RSS feeds and web sources, then uses Claude (Anthropic) to summarize, categorize, and surface the most relevant stories.
+An AI-powered news aggregator that collects articles from RSS feeds and web sources, then uses a language model to summarize, categorize, and surface the most relevant stories.
 
 ## Features
 
 - Fetches news from RSS feeds and web sources
 - Stores articles in a PostgreSQL database via SQLAlchemy
-- Uses the Anthropic Claude API to summarize and analyze articles
+- Uses an LLM API to summarize and analyze articles
 - Configurable via environment variables
 
 ## Setup
@@ -20,7 +20,7 @@ An AI-powered news aggregator that collects articles from RSS feeds and web sour
    ```
 3. Copy `.env.example` to `.env` and fill in your credentials:
    - `DATABASE_URL` — PostgreSQL connection string
-   - `ANTHROPIC_API_KEY` — Your Anthropic API key
+   - `ANTHROPIC_API_KEY` — API key for the summarization model
 
 ## Usage
 
